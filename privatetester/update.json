@@ -1,7 +1,7 @@
 {
-  "version_code": 10,
-  "version_name": "1.0.9",
+  "version_code": 11,
+  "version_name": "1.1.0",
   "apk_b64_url": "https://hulkmacaron.github.io/privatetester/app.apk.b64",
-  "sha256": "851e146cc3d747126bef68db75c24379d57fba53cb507e5ce18031964cb2b358",
-  "size": 116299
+  "sha256": "8251482fa33fd8ffe43a817e6b6e5c259b6c089dbe8ac35e1da4a4305391604b",
+  "size": 120395
 }
