@@ -1,8 +1,21 @@
 {
-  "version_code": 18,
+  "version_code": 19,
   "min_version_code": 16,
-  "version_name": "1.4.1",
+  "version_name": "1.5.0",
   "apk_b64_url": "https://hulkmacaron.github.io/privatetester/app.apk.b64",
-  "sha256": "7e40c1b9e3cfc83bb61e6f47029b04894392f1fc25a13a2cfd631d8a84d8cea0",
-  "size": 120395
+  "apk_b64_parts": [
+    "https://hulkmacaron.github.io/privatetester/app.apk.b64.1",
+    "https://hulkmacaron.github.io/privatetester/app.apk.b64.2",
+    "https://hulkmacaron.github.io/privatetester/app.apk.b64.3",
+    "https://hulkmacaron.github.io/privatetester/app.apk.b64.4",
+    "https://hulkmacaron.github.io/privatetester/app.apk.b64.5",
+    "https://hulkmacaron.github.io/privatetester/app.apk.b64.6",
+    "https://hulkmacaron.github.io/privatetester/app.apk.b64.7",
+    "https://hulkmacaron.github.io/privatetester/app.apk.b64.8",
+    "https://hulkmacaron.github.io/privatetester/app.apk.b64.9",
+    "https://hulkmacaron.github.io/privatetester/app.apk.b64.10",
+    "https://hulkmacaron.github.io/privatetester/app.apk.b64.11"
+  ],
+  "sha256": "839787d449c8107dbdb8fa97b7f2b4fb6642084b75005780c15b80dd9c5b9cc2",
+  "size": 8440117
 }
